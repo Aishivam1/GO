@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Data</title>
+</head>
+<body>
+
+<h2>Student Marks</h2>
+
+<table border="1">
+    <tr>
+        <th>Name</th>
+        <th>Marks</th>
+    </tr>
+
+    {{range .}}
+    <tr>
+        <td>{{.Name}}</td>
+        <td>{{.Marks}}</td>
+    </tr>
+    {{end}}
+
+</table>
+
+</body>
+</html>
